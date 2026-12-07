@@ -1,0 +1,15 @@
+name = "vitrina-mudanza"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vitrina"
+database_id = "REEMPLAZAR-CON-TU-DATABASE-ID"
+
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "vitrina-fotos"
+
+# Secrets (NO van aquí): OPENAI_API_KEY, ADMIN_PASSWORD, SESSION_SECRET
+# Opcionales: OPENAI_MODEL, AI_IMAGE_DETAIL, ANALYZE_WITH_BASE64
