@@ -1,0 +1,3 @@
+OPENAI_API_KEY=sk-...
+ADMIN_PASSWORD=pon-una-clave-larga
+SESSION_SECRET=cadena-aleatoria-de-32-o-mas-caracteres
