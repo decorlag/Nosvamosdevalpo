@@ -1,11 +1,11 @@
-name = "vitrina-mudanza"
+name = "nosvamosdevalpo"
 compatibility_date = "2025-01-01"
 pages_build_output_dir = "public"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "vitrina"
-database_id = "REEMPLAZAR-CON-TU-DATABASE-ID"
+database_id = "593474c9-5075-4099-a468-995a62473b72"
 
 [[r2_buckets]]
 binding = "PHOTOS"
