@@ -11,5 +11,6 @@ database_id = "593474c9-5075-4099-a468-995a62473b72"
 binding = "PHOTOS"
 bucket_name = "vitrina-fotos"
 
+# Cloudflare Pages + D1 + R2 configuration
 # Secrets (NO van aquí): OPENAI_API_KEY, ADMIN_PASSWORD, SESSION_SECRET
 # Opcionales: OPENAI_MODEL, AI_IMAGE_DETAIL, ANALYZE_WITH_BASE64
