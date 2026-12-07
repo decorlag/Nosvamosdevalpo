@@ -1,0 +1,11 @@
+{
+  "name": "vitrina-mudanza",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "db:local": "wrangler d1 execute vitrina --local --file=schema.sql",
+    "db:remote": "wrangler d1 execute vitrina --remote --file=schema.sql",
+    "deploy": "wrangler pages deploy public --project-name vitrina-mudanza"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}
